@@ -32,13 +32,13 @@ The `process` permission is required because the plugin uses `notify-send` for c
 For development reloads, use:
 
 ```bash
-dms ipc call plugins reload gameControllerBattery
+hype ipc call plugins reload gameControllerBattery
 ```
 
 Check current status with:
 
 ```bash
-dms ipc call plugins status gameControllerBattery
+hype ipc call plugins status gameControllerBattery
 ```
 
 ## Settings
